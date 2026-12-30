@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.ohspotted.com"><img src="https://raw.githubusercontent.com/ohspotted/.github/main/profile/banner.png" alt="OhSpotted – Company Monitoring API changes, hiring and signals" width="100%"></a>
+  <a href="https://www.ohspotted.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=org-profile"><img src="https://raw.githubusercontent.com/ohspotted/.github/main/profile/banner.png" alt="OhSpotted – Company Monitoring API changes, hiring and signals" width="100%"></a>
 </p>
 
 <p align="center">
 
-[![Website](https://img.shields.io/badge/Website-ohspotted.com-111827)](https://www.ohspotted.com) [![Get API key](https://img.shields.io/badge/Get%20an%20API%20key-111827)](https://www.ohspotted.com/signup) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://www.ohspotted.com/docs)
+[![Website](https://img.shields.io/badge/Website-ohspotted.com-111827)](https://www.ohspotted.com?utm_source=github&utm_medium=referral&utm_campaign=org-profile) [![Get API key](https://img.shields.io/badge/Get%20an%20API%20key-111827)](https://www.ohspotted.com/signup?utm_source=github&utm_medium=referral&utm_campaign=org-profile) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://www.ohspotted.com/docs?utm_source=github&utm_medium=referral&utm_campaign=org-profile)
 
 </p>
 
@@ -50,8 +50,8 @@ Use OhSpotted from your own language with a typed client:
 
 ### Tools
 
-[MCP server](https://www.ohspotted.com/api/mcp) · [Claude plugin](https://github.com/ohspotted/ohspotted-plugin) · [API docs](https://www.ohspotted.com/docs) · [OpenAPI](https://www.ohspotted.com/openapi.json)
+[MCP server](https://www.ohspotted.com/api/mcp) · [Claude plugin](https://github.com/ohspotted/ohspotted-plugin) · [API docs](https://www.ohspotted.com/docs?utm_source=github&utm_medium=referral&utm_campaign=org-profile) · [OpenAPI](https://www.ohspotted.com/openapi.json)
 
 ---
 
-📚 [API reference](https://www.ohspotted.com/docs) · 🔑 [Get your API key](https://www.ohspotted.com/signup) · 🌐 [www.ohspotted.com](https://www.ohspotted.com)
+📚 [API reference](https://www.ohspotted.com/docs?utm_source=github&utm_medium=referral&utm_campaign=org-profile) · 🔑 [Get your API key](https://www.ohspotted.com/signup?utm_source=github&utm_medium=referral&utm_campaign=org-profile) · 🌐 [www.ohspotted.com](https://www.ohspotted.com?utm_source=github&utm_medium=referral&utm_campaign=org-profile)
